@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+data/
+checkpoints/
+submission/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.tif
+*.tiff
+*.npy
+*.npz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
